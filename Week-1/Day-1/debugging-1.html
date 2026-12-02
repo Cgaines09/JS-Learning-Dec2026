@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <title>Hello World</title>
+    <style>
+        h1 {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Hello, World!</h1>
+    <button id="buttonWithText">Click me!</button>
+
+    <script>
+         document.addEventListener("DOMContentLoaded", function() {    
+        let buttonWithText = document.getElementById("buttonWithText");
+
+        buttonWithText.addEventListener("click", function() {
+            heading.textContent = "You clicked the button!";
+        });
+         });
+    </script>
+</body>
+</html>    
+
+<!---
+Why the code didn't initially work?
+
+Becuase the script was being ran before the content, and it's looking for code that is loaded in the body.  
+
+the error that appear in the console of the devloper inspection tool on the borwser showed uncaught typeError:  * It is because the addEventListener method cannot read this type.
+
+3. How did we fix it?
+
+we fixed it by ensuring that the "DOMContentLoaded" function was operating properly and coded correctly 
+
+by wrapping the code in the eventListener
+
+4. Easier and simplier Solution
+
+always put your <script> at the bottom of the body if you are not using a .js file to link to your html file.  This will ensure that the script is not ran before the content is loaded.
+
+->
