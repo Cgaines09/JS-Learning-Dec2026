@@ -1,0 +1,35 @@
+<!-- Developer: Christian Gaines-->>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions Assignment 2</title>
+</head>
+<body>
+    <script>
+
+
+       const Dub = function double(num){
+            console.log(num * 2);
+            return num * 2;
+        }
+
+       const trip = function triple(num){
+            console.log(num * 3);
+            return num * 3;
+        }
+
+        function apply(num, func){
+            let answer = func(num);
+           return answer;        
+        }
+        
+
+      apply(4, Dub);
+      apply(5, trip);
+
+    </script>
+    
+</body>
+</html>

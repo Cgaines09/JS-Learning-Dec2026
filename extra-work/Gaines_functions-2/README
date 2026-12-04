@@ -1,0 +1,23 @@
+1. Open Visual Studio Code.
+2. Create a new HTML file named `functions-2.html`.
+3. Add the default HTML document structure.
+4. Set the webpage title to `JavaScript Functions Assignment 2`.
+5. Add a `<script>` tag within the `<body>` element.
+
+## Assignment Instructions
+
+1. Define a function named `double` that accepts a numeric parameter called `num` and returns twice its value.
+
+2. Define a function named `triple` that accepts a numeric parameter called `num` and returns three times its value.
+
+3. Define a higher-order function named `apply` that accepts two parameters:
+   - `num` — A numeric value.
+   - `func` — A function to execute.
+
+   The `apply` function should call the provided function using `num` as its argument and return the result.
+
+4. Call the `apply` function using a number and the `double` function as arguments. Display the result in the console.
+
+5. Call the `apply` function using a number and the `triple` function as arguments. Display the result in the console.
+
+6. Run the HTML file and verify the results using the developer console.
