@@ -1,0 +1,122 @@
+/* Developer: Chris Foderingham
+Concepts:
+          if statements
+          else-if statements
+
+--- Conditions ---
+Return either true or false
+
+~ Comparison Operators ~
+
+===   Strict Equal        Returns true if value AND type are identical
+!==   Strict Not Equal    Returns true if value OR type are different
+==    Loose Equal         Converts type before comparing
+!=    Loose Not Equal     Converts type before checking if values differ
+>     Greater Than        true if left is larger than right
+<     Less Than           true if left is smaller than right
+>=    Greater or Equal    true if left is larger or equal        
+<=    Less or Equal       true if left is smaller or equal
+
+*/
+{
+  5 > 3 // true
+  10 < 5 // false
+  5 == "5" // true - Loose Equal will convert string "5" to an integer before comparing
+  5 === "5" // false - With Strict Equal, since the data types are different, they are not equal
+}
+/*
+--- "If" Statements ---
+Basic Syntax:
+if (condition) {
+  code here runs if true
+}
+*/
+{
+  // Example
+  let age = 20
+  if (age > 18) {
+    console.log("Adult")
+  } 
+
+  age = 12
+  if (age > 18) {
+    console.log("Adult");
+  }
+}
+
+
+/* 
+
+--- Adding Else to If Statements ---
+
+if (condition) {
+  code that is run if condition = true
+} else {
+  code that is run if condition != true  
+}
+
+--- Else If ---
+
+if (condition 1) {
+  code that is run if first condition is true
+} else if (condition 2) {
+  code that is run if preceding condition is false but this condition is true
+} else {
+  code that is run if no previous condition is true
+}
+
+NOTE: If statements do not require an else condition if there is no intent for something to happen 
+      if the condition for the statement is not met
+
+      truthy = anything that has value: 1, " ", true, {name: "Joe"}, [1,], []
+      falsy = seven in total: null, false, 0, "", undefined, NaN, 0n
+*/
+
+{
+  // If Else Example
+  let isDarkMode = true
+// if (condition = true)  {do this}
+  if (isDarkMode) {
+    console.log("Dark mode on")
+  } else {
+    console.log("Light mode on")
+  }
+
+  // Else If Example
+  let score = 80
+
+  if (score >= 90) {
+    console.log("A")
+  } else if (score >= 80) {
+    console.log("B")
+  } else if (score >= 70) {
+    console.log("C")
+  } else {
+    console.log("Keep practicing.")
+  }
+}
+
+
+// Switch Statements
+{
+  let fruit = 'orange'
+
+  switch(fruit) {
+    case 'apple':
+      console.log('Apple')
+      break
+
+    case 'orange':
+      console.log('Orange')
+      break
+
+    case 'banana':
+      console.log('Banana')
+      break
+
+    default:
+      console.log('Not a fruit')
+      break
+  }
+}
+

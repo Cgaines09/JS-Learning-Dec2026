@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <body>
+    <h1 id="heading">Choose Level</h1>
+    <button onclick="setLevel('easy')">Easy</button>
+    <button onclick="setLevel('medium')">Medium</button>
+    <button onclick="setLevel('hard')">Hard</button>
+    <script>
+      let heading = document.getElementById("heading");
+      function setLevel(level) {
+        // if (level === "easy") {
+        //   heading.style.color = "green";
+        // } else if (level === "medium") {
+        //   heading.style.color = "orange";
+        // } else {
+        //   heading.style.color = "red";
+        // }
+        switch(level) {
+          case 'easy':
+            heading.style.color = "green";
+            break
+          
+          case 'medium':
+            heading.style.color = "orange"
+            break
+          
+          case 'hard':
+            heading.style.color = "red"
+            break
+        }
+        
+      }
+    </script>
+  </body>
+</html>

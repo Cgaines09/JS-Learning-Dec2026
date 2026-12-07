@@ -1,0 +1,2 @@
+This project demonstrates the use of basic JavaScript conditional statements, including if, else, and switch statements.
+ It compares variable values, evaluates conditions, and displays corresponding messages in the browser console. The purpose of this project is to practice decision-making logic and control flow in JavaScript.

@@ -15,8 +15,9 @@ greet("Christian");
 //    Call it with arguments 5 and 7, and log the result.
 function add(a, b){
   console.log(a + b);
+  let sum = a + b;
+  return sum;
 }
-
 add(5, 7);
 
 // 4) Write a function square(num) that returns the square of a number.

@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <body>
+    <h1 id="heading">Welcome</h1>
+    <button onclick="changeMessage(1)">Morning</button>
+    <button onclick="changeMessage(2)">Night</button>
+    <script>
+      let heading = document.getElementById("heading");
+      function changeMessage(time) {
+        if (time === 1) {
+          heading.textContent = "Good Morning!";
+        } else {
+          heading.textContent = "Good Night!";
+        }
+
+        
+      }
+
+      // Add in 2 more buttons (Afternoon and Evening)
+      // Add else if conditions for Afternoon and Evening 
+
+      // = → Assignment Operator - Gives value
+      // == or === → Comparison Operator - Evaluate if values are equal
+    </script>
+  </body>
+</html>
