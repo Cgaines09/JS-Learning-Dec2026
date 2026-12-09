@@ -1,3 +1,4 @@
+/*Christian Gaines*/
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,22 +8,23 @@
 </head>
 <body>
     <script>
-
+        //created an empty array "numbers" and used the "push" array property to add values to the empty array.
         const numbers = [];
         numbers.push(1);
         numbers.push(34);
         numbers.push(7);
         numbers.push(14676876);
+        console.log(numbers); //print to console
+
+        numbers.pop(); // removes the last number in the array
         console.log(numbers);
 
-        numbers.pop();
+        numbers.shift(); // removes the first number is the array
         console.log(numbers);
 
-        numbers.shift();
-        console.log(numbers);
+        numbers.unshift(50); // adds a number number to the beginning of the array
 
-        numbers.unshift(50);
-
+       //this is a "for" loop that print the array based on the [i] index beginning with zero and stops once "i" value is no longer less than three
         for(i=0 ; i < 3; i++){
             console.log(numbers[i]);
         }
