@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <body>
+    <div id="projects"></div>
+    <script>
+      let projects = ["Project A", "Project B", "Project C"];
+      let container = document.getElementById("projects");
+      for (let i = 0; i < projects.length; i++) {
+        let card = document.createElement("div");
+        card.textContent = projects[i];
+        container.appendChild(card);
+      }
+    </script>
+  </body>
+</html>

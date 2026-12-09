@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <body>
+    <ul id="nav"></ul>
+    <script>
+      let links = ["Home", "About", "Contact"];
+      let nav = document.getElementById("nav");
+      for (let i = 0; i < links.length; i++) {
+        let li = document.createElement("li");
+        li.textContent = links[i]; // links[0] links[1]
+        nav.appendChild(li);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <body>
+    <div id="menu"></div>
+    <script>
+      let menuItems = ["Dashboard", "Profile", "Settings"];
+      let menu = document.getElementById("menu");
+      for (let i = 0; i < menuItems.length; i++) {
+        let link = document.createElement("button");
+        link.textContent = menuItems[i];
+        menu.appendChild(link);
+      }
+    </script>
+  </body>
+</html>
