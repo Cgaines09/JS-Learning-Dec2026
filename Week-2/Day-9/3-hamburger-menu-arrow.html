@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <body>
+    <div id="menu" style="display: none">Menu</div>
+    <button id="btn">Menu</button>
+    <script>
+      let menu = document.getElementById("menu");
+      let btn = document.getElementById("btn");
+      btn.addEventListener("click", () => {
+        menu.style.display = menu.style.display === "none" ? "block" : "none";
+      });
+    </script>
+  </body>
+</html>

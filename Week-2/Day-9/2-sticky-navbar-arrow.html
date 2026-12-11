@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+  <body>
+    <div style="height: 50px;"></div>
+    <nav id="nav">Navbar</nav>
+    <div style="height: 200vh"></div>
+    <script>
+      let nav = document.getElementById("nav");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          nav.style.position = "fixed";
+        }
+      });
+    </script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <nav id="nav" style="font-size: xx-large">NavBar</nav>
+    <p class="content" style="height: 250vh; background-color: blue"></p>
+
+    <script>
+      let nav = document.getElementById("nav");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          nav.style.position = "fixed";
+          nav.style.color = "white";
+        } else if (window.scrollY < 50) {
+          nav.style.position = "static";
+          nav.style.color = "black";
+        }
+      });
+    </script>
+  </body>
+</html> 
+-->

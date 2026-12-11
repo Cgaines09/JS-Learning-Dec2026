@@ -1,0 +1,44 @@
+// Christian Gaines
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Arrays Assignment 1</title>
+</head>
+<body>
+    <script>
+        // created an array called "fruits" and added elements using the push method.
+        let fruits = [];
+        fruits.push("apple");
+        fruits.push("banana");
+        fruits.push("pear");
+        fruits.push("strawberry");
+        
+        // used the join method to join elements in array and separated by a commas
+        fruits.join(" , ");
+
+        // use the splice method to create a new array that contains the elements of from index 1 -> 4
+        // of the orginal array and store them into a new array variable called "someFruits", the last element is not included
+
+        const someFruits = fruits.slice(1,4);
+
+        // using the splice method to remove the element at index 1 from "someFruits"
+        someFruits.splice(1,1);
+
+        console.log(fruits);
+        console.log(someFruits);
+
+        const moreFruits=["papaya","guava", "jackfruit"];
+        console.log(moreFruits);
+
+        //combining the "fruits" and "moreFruits" arrays
+        fruits = fruits.concat(moreFruits);
+        console.log(fruits);
+
+        //indexOf method is used to find the index of the keyword "papaya" in the array
+        console.log(fruits.indexOf("papaya"));
+    </script>
+    
+</body>
+</html>

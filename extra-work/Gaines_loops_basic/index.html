@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops: Basics</title>
+</head>
+<body>
+    <script>
+        //Developer: Christian Gaines
+        //for loop was created, and will print out to console 1 => 10.
+        for(let i = 1; i <=10; i++){
+            console.log(i);
+        }
+
+        //while loop was created, and will print out only even numbers to console.
+        let a = 1;
+        //while loop takes the varible and compares it to the condition and excute code only while the condition is true
+        while(a <= 10){
+            //only if the variable's remainder is 0 will the code execute. otherwise just increase the variable by 1
+            if(a % 2 == 0){
+                console.log(a);
+                a++;
+            }
+            else{
+                a++;
+            }
+        }
+        
+        // do while loop was created, and will printed out 1 => 5
+        let i = 1;
+        do{
+            console.log(i);
+            i++;
+        }
+        while(i <= 5); //loop will repeat until condition is no longer true
+    </script>
+</body>
+</html>
